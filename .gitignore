@@ -1,0 +1,25 @@
+# UE5 Essentials
+*.sln
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.unsuccessfulbuild
+*.VC.db
+.vscode/
+.vs/
+
+# Build directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
